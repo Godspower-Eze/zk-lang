@@ -1,9 +1,11 @@
-use clap::Parser;
 use ark_bn254::Fr;
 use ark_ff::Field;
+use clap::Parser;
 
-mod token;
+mod ast;
 mod lexer;
+mod parser;
+mod token;
 
 #[derive(Parser, Debug)]
 #[command(version, about, long_about = None)]
